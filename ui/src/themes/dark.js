@@ -11,6 +11,14 @@ export default {
     type: 'dark',
   },
   overrides: {
+    MuiAppBar: {
+      colorSecondary: {
+        backgroundColor: '#ff6f00',
+      },
+      root: {
+        backgroundColor: '#ff6f00',
+      },
+    },
     MuiFormGroup: {
       root: {
         color: 'white',

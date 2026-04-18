@@ -56,10 +56,10 @@ export default defineConfig({
 // PWA manifest
 function manifest() {
   return {
-    name: 'Navidrome',
-    short_name: 'Navidrome',
+    name: 'TUBADROME',
+    short_name: 'TUBADROME',
     description:
-      'Navidrome, an open source web-based music collection server and streamer',
+      'TUBADROME — TubaBass HQ private music library (Navidrome-based)',
     categories: ['music', 'entertainment'],
     display: 'standalone',
     start_url: './',
